@@ -46,6 +46,8 @@ printf %s "smtp.mailgun.org raspberrypi_diagnostic@sandboxd9ab5c704d1e4ae9b9c66b
 echo "Updating PostFix Email System." ; sleep 1
 #
 postmap /etc/postfix/sasl_passwd
+postmap /etc/postfix/generic
+systemctl restart postfix
 #
 # Linking required menu scripts
 #
