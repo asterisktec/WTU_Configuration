@@ -106,8 +106,8 @@ chown wpadmin:wpadmin -R /home/wpadmin/
 #
 systemctl restart cron.service
 #
-sudo postmap /etc/postfix/generic
-sudo systemctl restart postfix
+postmap /etc/postfix/generic
+systemctl restart postfix
 #
 echo "Restoring Site Name and Testing Server" ; sleep 1
 #
