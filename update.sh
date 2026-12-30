@@ -106,6 +106,9 @@ chown wpadmin:wpadmin -R /home/wpadmin/
 #
 systemctl restart cron.service
 #
+sudo postmap /etc/postfix/generic
+sudo systemctl restart postfix
+#
 echo "Restoring Site Name and Testing Server" ; sleep 1
 #
 cp /opt/wellpass_old/site_name /opt/wellpass/
