@@ -110,4 +110,7 @@ echo "Restarting Scheduler"
 #
 systemctl restart cron.service
 #
+postmap /etc/postfix/generic
+systemctl restart postfix
+#
 echo "Installation and setup complete..."
